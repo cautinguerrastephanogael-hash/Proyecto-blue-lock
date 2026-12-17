@@ -1,0 +1,6 @@
+{
+  "name": "PelucheSpin",
+  "description": "Videojuego de colección de peluches con ruleta de rarezas y probabilidades reales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
